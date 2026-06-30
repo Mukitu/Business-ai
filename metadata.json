@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Operating System",
+  "description": "A high-fidelity AI Business Operating System designed for Bangladeshi SMEs, providing specialized AI Agents, customer relationship management, document orchestration, and localized business generation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

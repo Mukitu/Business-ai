@@ -1,0 +1,8 @@
+# Robots.txt for AI Business OS
+# Target: Search engine index parameters
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dashboard/
+
+Sitemap: https://aibusinessos.com.bd/sitemap.xml
